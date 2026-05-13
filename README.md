@@ -16,12 +16,10 @@ This script resolves the members of a **Cisco Defense Orchestrator (CDO) / Cloud
 - Cisco CDO API token
 - Network access to your CDO tenant
 
-Install dependencies:
+Install dependencies and Run:
 
 ```bash
 pip install requests
 
-
-## Usage Examples Powershell
-
 python script.py --domain-uuid <UUID> --base-url https://<BASE URL> --api-token <CDO_API> <group name>
+```
