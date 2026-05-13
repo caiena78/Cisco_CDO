@@ -6,12 +6,6 @@ This script resolves the members of a **Cisco Defense Orchestrator (CDO) / Cloud
 - ✅ Referenced Network, Host, Range, and FQDN objects
 - ✅ Outputs normalized JSON (automation‑friendly)
 
-It is designed to work well with:
-- **n8n**
-- **PowerShell**
-- **Windows CMD**
-- **Linux / macOS**
-- **CI/CD pipelines**
 
 ---
 
